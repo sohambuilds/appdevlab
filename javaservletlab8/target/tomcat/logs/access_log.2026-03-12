@@ -1,0 +1,11 @@
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:11:50:55 +0530] "GET /javaservletlab8/employee HTTP/1.1" 200 59 http-bio-9091-exec-1 677
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:11:50:58 +0530] "GET /favicon.ico HTTP/1.1" 404 - http-bio-9091-exec-3 0
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:11:52:49 +0530] "GET /javaservletlab8/employee.html HTTP/1.1" 200 359 http-bio-9091-exec-5 12
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:11:53:08 +0530] "GET /javaservletlab8/employee?eno=1 HTTP/1.1" 200 178 http-bio-9091-exec-8 32
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:11:53:17 +0530] "GET /javaservletlab8/employee?eno=2 HTTP/1.1" 200 176 http-bio-9091-exec-10 6
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:11:53:21 +0530] "GET /javaservletlab8/employee?eno=3 HTTP/1.1" 200 176 http-bio-9091-exec-10 6
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:11:57:23 +0530] "GET /javaservletlab8/employee?eno=1 HTTP/1.1" 200 178 http-bio-9091-exec-2 0
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:13:18:21 +0530] "GET /javaservletlab8/login.html HTTP/1.1" 200 405 http-bio-9091-exec-1 85
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:13:18:30 +0530] "POST /javaservletlab8/login HTTP/1.1" 200 197 http-bio-9091-exec-3 827
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:13:18:33 +0530] "GET /javaservletlab8/login.html HTTP/1.1" 304 - http-bio-9091-exec-4 3
+0:0:0:0:0:0:0:1 - - [12/Mar/2026:13:18:40 +0530] "POST /javaservletlab8/login HTTP/1.1" 200 119 http-bio-9091-exec-5 4

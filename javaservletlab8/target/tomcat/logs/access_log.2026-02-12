@@ -1,0 +1,2 @@
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:10:35:55 +0530] "GET /javaservletlab8/date HTTP/1.1" 200 48 http-bio-9090-exec-1 58
+0:0:0:0:0:0:0:1 - - [12/Feb/2026:10:35:57 +0530] "GET /favicon.ico HTTP/1.1" 404 - http-bio-9090-exec-3 0
